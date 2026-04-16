@@ -137,9 +137,8 @@ INSERT INTO categories (name, slug, description) VALUES
 ('🪝 Crochets', 'crochets', 'Matériel professionnel');
 
 INSERT INTO site_settings (key, value, description) VALUES 
-('whatsapp_number', '22900000000', 'Numéro officiel pour les commandes'),
+('whatsapp_number', '22967317782', 'Numéro officiel pour les commandes'),
 ('site_name', 'Knitter’s 🇧🇯', 'Nom de la marque'),
 ('hero_title', 'L''Art du Crochet Béninois', 'Titre de la page d''accueil'),
 ('hero_subtitle', 'Artisanat moderne et élégance africaine', 'Sous-titre accueil'),
-('instagram_url', 'https://instagram.com/knitters', 'Lien Instagram'),
-('facebook_url', 'https://facebook.com/knitters', 'Lien Facebook');
+('instagram_url', 'https://www.instagram.com/knitter_s_/', 'Lien Instagram'),

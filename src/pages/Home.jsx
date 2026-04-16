@@ -1,16 +1,22 @@
 import { Link } from 'react-router-dom'
+import { useSiteSettings } from '@/hooks/useSiteSettings'
 
 export default function Home() {
+  const { settings, loading } = useSiteSettings()
+
   return (
     <div className="bg-brand-white text-brand-black">
       <main className="max-w-6xl mx-auto px-6 py-12">
         {/* Style Test Header */}
         <div className="text-center mb-16 animate-in fade-in slide-in-from-bottom-4 duration-1000">
-          <span className="text-brand-blue-sky font-bold tracking-widest uppercase text-xs">Bienvenue sur Knitter’s 🇧🇯</span>
-          <h2 className="text-5xl font-extrabold mt-2 text-brand-blue-royal">L'Art du Crochet Béninois</h2>
+          <span className="text-brand-blue-sky font-bold tracking-widest uppercase text-xs">
+            {loading ? 'Chargement...' : (settings.site_name || 'Knitter’s 🇧🇯')}
+          </span>
+          <h2 className="text-5xl font-extrabold mt-2 text-brand-blue-royal">
+            {loading ? '...' : (settings.hero_title || "L'Art du Crochet Béninois")}
+          </h2>
           <p className="text-gray-500 mt-4 max-w-xl mx-auto text-lg">
-            Découvrez une collection unique de vêtements et accessoires faits main, 
-            mêlant tradition artisanale et style moderne.
+            {loading ? '...' : (settings.hero_subtitle || "Découvrez une collection unique de vêtements et accessoires faits main.")}
           </p>
           <div className="mt-8 flex justify-center gap-4">
              <Link to="/boutique" className="bg-brand-blue-royal text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-brand-blue-royal/40 transition-all">
